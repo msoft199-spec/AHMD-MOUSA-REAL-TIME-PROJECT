@@ -1,2 +1,10 @@
-# AHMD-MOUSA-REAL-TIME-PROJECT
-its me the one with three checkmarks next to my name professor  :)  , hope get full mark 
+#                اسماء الطلاب 
+
+# أحمد حافظ اسد موسى \\ سبيدا نسيب محمد \\ احمد حسين شيخ علي
+
+# NDKY  رمز المجموعة 
+
+# ESP32  الجهاز 
+
+# WOKWI رابط مشروع 
+https://wokwi.com/projects/481688360975341569
